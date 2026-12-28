@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lukas Budi Saleh</title>
+<meta name="description" content="Software engineer in Surabaya, Indonesia. Backend, cloud and offline-first systems.">
+<meta property="og:title" content="Lukas Budi Saleh, software engineer">
+<meta property="og:description" content="Backend, cloud and offline-first systems. Unplug the site and see what happens.">
+<meta name="theme-color" content="#fdfdfb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header id="top">
+  <a class="who" href="#hero">Lukas Budi Saleh</a>
+  <nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <button id="plug" type="button" aria-pressed="false">
+    <svg viewBox="0 0 64 24" aria-hidden="true"><path class="wire" d="M0 12h14"/><g class="male"><rect x="13" y="5" width="13" height="14" rx="3"/><path d="M26 9h7M26 15h7"/></g><g class="female"><rect x="36" y="4" width="14" height="16" rx="3"/><path class="wire" d="M50 12h14"/></g></svg>
+    <span id="plugText">Unplug this site</span>
+  </button>
+</header>
+
+<main>
+<section id="hero">
+  <h1><span class="sr">Lukas Budi Saleh</span><span id="name" aria-hidden="true"></span></h1>
+  <div class="bio">
+    <h2>I'm a software engineer who takes backend and cloud systems from first idea to production.</h2>
+    <div>
+      <p>At PT Japfa Comfeed Indonesia I led backend development for applications used across the country, turning complex business needs into reliable releases. I'm comfortable guiding a team and owning a product end to end. Lately I also build AI multi-agent systems with Python.</p>
+      <p class="links"><a class="solid" href="#contact">Get in touch</a><a href="Lukas-Budi-Saleh-CV.pdf" download>Download CV</a></p>
+    </div>
+  </div>
+  <ul class="facts">
+    <li><b>3+ years</b>of professional experience</li>
+    <li><b>AWS certified</b>Solutions Architect Associate, 2022</li>
+    <li><b>3.95 GPA</b>in Informatics Engineering</li>
+  </ul>
+</section>
+
+<section id="work"><h2>Products I've built and worked on</h2></section>
+
+<article id="pos" class="proj pink">
+  <div class="about"><h3>Offline-First Point of Sale</h3><div><p>A retail checkout that keeps selling when the internet is down, then syncs on its own.</p><p class="stack">Next.js, TypeScript, Prisma, PostgreSQL, Dexie</p></div></div>
+  <div class="stage iso"><div class="scene">
+    <button type="button" class="shot a"><img src="img/pos-dash-d.webp" width="1500" height="938" loading="lazy" alt="Point of sale dashboard with daily revenue and best sellers"></button>
+    <button type="button" class="shot b"><img src="img/pos-cart-d.webp" width="1500" height="938" loading="lazy" alt="Checkout screen with product list, cart and totals"></button>
+    <button type="button" class="shot c"><img src="img/pos-top.webp" width="708" height="573" loading="lazy" alt="Best-selling products over seven days"></button>
+    <button type="button" class="shot d"><img src="img/pos-chart.webp" width="708" height="573" loading="lazy" alt="Seven-day revenue chart"></button>
+    <button type="button" class="shot e"><img src="img/pos-paybox.webp" width="576" height="846" loading="lazy" alt="Cash payment window"></button>
+  </div></div>
+</article>
+
+<article id="wifi" class="proj yellow">
+  <div class="about"><h3>WifiPlz</h3><div><p>Public Wi-Fi passwords, shared by players and ranked by how well they still work.</p><p class="stack">React, Node.js, Express, PostgreSQL, Capacitor</p></div></div>
+  <div class="stage arc"><div class="scene">
+    <button type="button" class="shot p1"><img src="img/wifi-home-m.webp" width="560" height="1212" loading="lazy" alt="WifiPlz home screen"></button>
+    <button type="button" class="shot p2"><img src="img/wifi-pop-m.webp" width="560" height="1212" loading="lazy" alt="Popular hotspots list"></button>
+    <button type="button" class="shot p3"><img src="img/wifi-loc-m.webp" width="560" height="1212" loading="lazy" alt="Location page with a rated password"></button>
+    <button type="button" class="shot p4"><img src="img/wifi-qr-m.webp" width="560" height="1212" loading="lazy" alt="QR code to join a network"></button>
+    <button type="button" class="shot bar"><img src="img/wifi-card.webp" width="1100" height="268" loading="lazy" alt="Password card showing that 92% of voters say it works"></button>
+  </div></div>
+</article>
+
+<article id="service" class="proj blue">
+  <div class="about"><h3>Service Job Management App</h3><div><p>Jobs, technicians and payments for an appliance service team, on one board.</p><p class="stack">Astro, TypeScript, PostgreSQL, Docker</p></div></div>
+  <div class="stage book"><div class="scene">
+    <button type="button" class="shot l"><img src="img/svc-home-d.webp" width="1500" height="938" loading="lazy" alt="Service job dashboard"></button>
+    <button type="button" class="shot r"><img src="img/svc-report-d.webp" width="1500" height="938" loading="lazy" alt="Technician report with income totals"></button>
+    <button type="button" class="shot bar"><img src="img/svc-stats.webp" width="1100" height="159" loading="lazy" alt="Counts of scheduled, unpaid and total jobs"></button>
+    <button type="button" class="shot m1"><img src="img/svc-home-m.webp" width="560" height="1212" loading="lazy" alt="Job dashboard on a phone"></button>
+    <button type="button" class="shot m2"><img src="img/svc-edit-m.webp" width="560" height="1212" loading="lazy" alt="Job form on a phone"></button>
+  </div></div>
+</article>
+
+<article id="mobile" class="proj white">
+  <div class="about"><h3>B2B Feed Ordering and Customer Loyalty Apps</h3><div><p>Two nationwide mobile apps for an agri-food company. I built features, tuned the backend for thousands of daily transactions, and connected them to SAP and internal databases.</p><p class="stack">Node.js, Express, PostgreSQL, Redis</p></div></div>
+  <div class="stage fan"><div class="scene">
+    <button type="button" class="shot f1"><img src="img/feed-menu.webp" width="504" height="896" loading="lazy" alt="Feed ordering app main menu"></button>
+    <button type="button" class="shot f2"><img src="img/feed-order.webp" width="504" height="896" loading="lazy" alt="Feed order form"></button>
+    <button type="button" class="shot f3"><img src="img/rewards-home.webp" width="466" height="1008" loading="lazy" alt="Loyalty app home with points and promotions"></button>
+    <button type="button" class="shot f4"><img src="img/rewards-redeem.webp" width="466" height="1008" loading="lazy" alt="Loyalty app redemption confirmation"></button>
+  </div></div>
+</article>
+
+<section id="earlier">
+  <h2>Earlier projects</h2>
+  <dl>
+    <div><dt>Load testing on demand</dt><dd>Provisions infrastructure on Google Cloud, then runs load tests and monitors how web applications hold up.<span>Pulumi, GCP, MERN</span></dd></div>
+    <div><dt>Appliance service platform</dt><dd>Service management with real-time updates, user authentication and automated deployment.<span>MERN, Shadcn, Vercel</span></dd></div>
+    <div><dt>Hospital database</dt><dd>A distributed database system set up for high availability and scale.<span>Oracle Database</span></dd></div>
+    <div><dt>Desktop POS and service records</dt><dd>A point-of-sale desktop app with reporting, plus a web app for client service records, built for a service company in 2022.<span>C#, Crystal Reports, Laravel, MySQL</span></dd></div>
+  </dl>
+</section>
+
+<section id="experience">
+  <div class="head"><h2>Experience, to scale</h2><p>Bars sit on a real calendar. Open a row for the details.</p></div>
+  <div class="axis" aria-hidden="true"><i>2020</i><i>2021</i><i>2022</i><i>2023</i><i>2024</i><i>2025</i><i>2026</i></div>
+  <div id="xp"></div>
+</section>
+
+<section id="skills">
+  <div>
+    <h2>What I work with</h2>
+    <dl>
+      <div><dt>Backend</dt><dd>Node.js, Express, Fastify, Laravel, REST API design</dd></div>
+      <div><dt>Cloud</dt><dd>AWS, Google Cloud, Pulumi, Docker, Kubernetes, Vercel</dd></div>
+      <div><dt>Data</dt><dd>PostgreSQL, MySQL, Oracle, MongoDB, Redis</dd></div>
+      <div><dt>Frontend</dt><dd>React, Vue, C# WinForms</dd></div>
+      <div><dt>AI</dt><dd>Multi-agent systems with Python and large language models</dd></div>
+      <div><dt>Team</dt><dd>Team lead, code review, teaching, Git on GitHub and GitLab</dd></div>
+    </dl>
+  </div>
+  <div>
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li><b>AWS Certified Solutions Architect, Associate</b>Sep 2022</li>
+      <li><b>AWS Certified Cloud Practitioner</b>Sep 2022</li>
+      <li><b>Become an AWS Elite Cloud Engineer</b>Elite Academy and Kominfo, Dec 2022</li>
+      <li><b>AWS Academy Cloud Architecture</b>Sep 2022</li>
+      <li><b>AWS Academy Cloud Foundation</b>Sep 2022</li>
+      <li><b>Laravel Web Development</b>SanberCode, Jan 2021</li>
+      <li><b>React JS Web Frontend</b>SanberCode, Aug 2020</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="ply pink">
+  <div>
+    <h2>Let's build something that stays up</h2>
+    <p>Tell me what you're working on. I'm based in Surabaya, Indonesia.</p>
+    <p class="links"><a class="solid" href="mailto:lukassbudi@gmail.com">lukassbudi@gmail.com</a><a href="https://www.linkedin.com/in/lukasbudi" target="_blank" rel="noopener">LinkedIn</a><a href="Lukas-Budi-Saleh-CV.pdf" download>Download CV</a></p>
+  </div>
+</section>
+</main>
+<footer><span>Lukas Budi Saleh, Surabaya</span><a href="#hero">Back to top</a></footer>
+<div id="toast" role="status"></div>
+<dialog id="zoom" aria-label="Screenshot"><button type="button" id="zoomX">Close</button><img id="zoomImg" alt=""><p id="zoomCap"></p></dialog>
+<script src="app.js"></script>
+</body>
+</html>
